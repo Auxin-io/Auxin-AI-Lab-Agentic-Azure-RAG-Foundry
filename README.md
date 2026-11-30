@@ -19,7 +19,7 @@ User -> Foundry agent (gpt-4.1-mini) -> file_search tool -> matching chunks -> a
 
 The diagram below shows the workflow of the project.
 
-<img width="3120" height="1086" alt="AI Project#1 - Doc Intel AWS v2 - RAG-Workflow" src="https://github.com/user-attachments/assets/14b06475-1662-4e7c-b934-3ae9215988b4" />
+<img alt="AI Project#1 - Doc Intel AWS v2 - RAG-Workflow" src="docs/workflow.png">
 
 `fetch_documents.py` pulls the OCR texts from the ingestion Blob
 with your Entra identity, `create_agent.py` uploads them (purpose `agents`), builds the
